@@ -2,6 +2,7 @@ from . import io, run_result
 from .agent import Agent, AgentTask, ModelSettings
 from .agent_session import AgentSession, VoiceActivityVideoSampler
 from .chat_cli import ChatCLI
+from .filler_filter import FillerFilterConfig, FillerFilteredAgentActivity
 from .events import (
     AgentEvent,
     AgentFalseInterruptionEvent,
@@ -47,6 +48,8 @@ __all__ = [
     "FunctionToolsExecutedEvent",
     "AgentFalseInterruptionEvent",
     "TranscriptSynchronizer",
+    "FillerFilterConfig",
+    "FillerFilteredAgentActivity",
     "io",
     "room_io",
     "run_result",
